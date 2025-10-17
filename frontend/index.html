@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>KLH Lost & Found Portal</title>
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+  <header>
+    <div class="logo">
+      <img src="https://upload.wikimedia.org/wikipedia/en/f/fb/KL_University_logo.png" alt="KLH Logo">
+      <h1>KLH Lost & Found</h1>
+    </div>
+    <nav>
+      <a href="#" onclick="showSection('home')">Home</a>
+      <a href="#" onclick="showSection('report')">Report</a>
+      <a href="#" onclick="showSection('items')">Lost & Found</a>
+      <a href="#" onclick="showSection('contact')">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+    <!-- HOME -->
+    <section id="home" class="active">
+      <div class="hero">
+        <h2>Welcome to KLH Lost & Found Portal</h2>
+        <p>Helping students reconnect with their belongings — securely and efficiently.</p>
+        <button onclick="showSection('report')">Report Lost/Found Item</button>
+      </div>
+
+      <div class="info-grid">
+        <div class="card">
+          <h3>📦 Lost an Item?</h3>
+          <p>Report it here and let others help you find it quickly.</p>
+        </div>
+        <div class="card">
+          <h3>🔍 Found Something?</h3>
+          <p>Submit details so the rightful owner can claim it responsibly.</p>
+        </div>
+        <div class="card">
+          <h3>🕒 Fast Response</h3>
+          <p>All reports are reviewed instantly and listed for everyone to see.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- REPORT -->
+    <section id="report">
+      <h2>Report Lost or Found Item</h2>
+      <form id="reportForm">
+        <div class="form-group">
+          <label>Type of Report</label>
+          <select id="type" required>
+            <option value="lost">Lost</option>
+            <option value="found">Found</option>
+          </select>
+        </div>
+
+        <div class="form-group">
+          <label>Your Name</label>
+          <input type="text" id="name" placeholder="Enter your name" required />
+        </div>
+
+        <div class="form-group">
+          <label>Item Name</label>
+          <input type="text" id="item" placeholder="Example: Wallet, Phone, ID Card" required />
+        </div>
+
+        <div class="form-group">
+          <label>Description</label>
+          <textarea id="description" placeholder="Briefly describe the item (color, details, location, etc.)"></textarea>
+        </div>
+
+        <div class="form-group">
+          <label>Location</label>
+          <input type="text" id="location" placeholder="Where was it lost/found?" required />
+        </div>
+
+        <div class="form-group">
+          <label>Email</label>
+          <input type="email" id="email" placeholder="Your email" required />
+        </div>
+
+        <button type="submit" class="btn-primary">Submit Report</button>
+        <p id="message"></p>
+      </form>
+    </section>
+
+    <!-- ITEMS -->
+    <section id="items">
+      <h2>All Reported Items</h2>
+      <div id="itemsList" class="item-grid"></div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact">
+      <h2>Contact Us</h2>
+      <p>📍 KLH University, Hyderabad Campus</p>
+      <p>📧 support@klhlostfound.edu</p>
+      <p>📞 +91 98765 43210</p>
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2025 KLH Lost & Found Portal | Developed for the KLH community</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

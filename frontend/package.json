@@ -1,0 +1,19 @@
+{
+  "name": "klh-lost-and-found-frontend",
+  "version": "1.0.0",
+  "description": "Frontend for KLH Lost & Found system",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "start": "http-server -c-1 ."
+  },
+  "keywords": [],
+  "author": "Hasini Reddy",
+  "license": "ISC",
+  "devDependencies": {
+    "http-server": "^14.1.1"
+  },
+  "dependencies": {
+    "react-router-dom": "^7.9.4"
+  }
+}
